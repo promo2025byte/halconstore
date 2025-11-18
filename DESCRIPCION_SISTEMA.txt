@@ -1,0 +1,95 @@
+================================================================================
+                    DESCRIPCIÓN DEL SISTEMA - HALCON STORE
+================================================================================
+
+--------------------------------------------------------------------------------
+1. DESCRIPCIÓN DEL SISTEMA
+--------------------------------------------------------------------------------
+
+Sistema: Sitio Web Promocional - Halcon Store
+Tipo: Landing Page / Página Web Corporativa
+Propósito: Página web promocional para una tienda especializada en productos 
+           tácticos y de supervivencia.
+
+DESCRIPCIÓN GENERAL:
+El sistema es una página web de presentación para Halcon Store, una tienda 
+especializada en la venta de productos tácticos y de supervivencia. El sitio 
+web permite a los usuarios conocer los servicios y productos que ofrece la 
+empresa, incluyendo equipos de campismo, ropa táctica, herramientas 
+multifuncionales y equipos de supervivencia.
+
+FUNCIONALIDADES PRINCIPALES:
+- Presentación de la marca y valores corporativos
+- Sección "Acerca de" con información descriptiva del negocio
+- Galería de productos con imágenes y descripciones
+- Formulario de suscripción para recibir actualizaciones
+- Información de contacto (email, teléfono, ubicación)
+- Navegación responsive con menú hamburguesa
+- Enlaces a redes sociales
+
+CARACTERÍSTICAS:
+- Diseño moderno y responsivo (adaptable a diferentes dispositivos)
+- Navegación suave entre secciones
+- Barra de navegación que se reduce al hacer scroll
+- Formulario de contacto con validación de email
+- Interfaz intuitiva y atractiva visualmente
+
+
+--------------------------------------------------------------------------------
+2. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+
+FRONTEND:
+- HTML5: Estructura y contenido de la página web
+- CSS3: Estilos y diseño visual del sitio
+- JavaScript (Vanilla): Interactividad y comportamiento dinámico
+
+FRAMEWORKS Y LIBRERÍAS:
+- Bootstrap 5.2.3: Framework CSS para diseño responsive y componentes UI
+  (navbar, formularios, grid system, scrollspy)
+  
+- Font Awesome 6.3.0: Biblioteca de iconos vectoriales
+  (iconos sociales, UI elements)
+  
+- Google Fonts: Fuentes tipográficas web
+  - Varela Round: Fuente principal
+  - Nunito: Fuente secundaria con múltiples pesos
+
+SERVICIOS EXTERNOS:
+- Start Bootstrap SB Forms: Sistema de formularios para el manejo de 
+  suscripciones (requiere configuración con API token)
+
+VERSIONES:
+- Bootstrap: 5.2.3
+- Font Awesome: 6.3.0
+- JavaScript: ES6+ (Vanilla JavaScript)
+
+
+--------------------------------------------------------------------------------
+3. ESTRUCTURA DEL SISTEMA
+--------------------------------------------------------------------------------
+
+ESTRUCTURA DE DIRECTORIOS:
+
+enzo franco/
+│
+├── index.html                 # Archivo principal HTML
+│
+├── css/
+│   └── styles.css             # Estilos principales del sitio
+│
+├── js/
+│   └── scripts.js             # Scripts JavaScript para interactividad
+│
+└── assets/
+    └── img/                   # Imágenes del sitio
+        ├── bg-masthead.jpg
+        ├── bg-signup.jpg
+        ├── Captura de pantalla 2025-09-01 101913.png
+        ├── Captura de pantalla 2025-09-02 113116.png
+        ├── Captura de pantalla 2025-09-09 145101.png
+        ├── demo-image-01.jpg
+        ├── demo-image-02.jpg
+        └── istockphoto-1297082488-612x612.jpg
+
+
